@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T17:42:00Z",
+  "lastUpdated": "2026-12-03T21:40:52Z",
   "baseCurrency": "USD",
   "index": 113.43,
   "totalReturnPct": 13.43,
@@ -10,32 +10,7 @@
     "volatilityPct": 26.4,
     "sharpe": 0.77
   },
-  "holdings": [
-    {
-      "symbol": "JPM",
-      "name": "JPMORGAN CHASE & CO",
-      "assetClass": "Equity",
-      "sector": "Financials",
-      "unrealizedPnlPct": 9.76,
-      "weight": 32.45
-    },
-    {
-      "symbol": "QQQ",
-      "name": "INVESCO QQQ TRUST SERIES 1",
-      "assetClass": "ETF",
-      "sector": "US Large Cap ETF",
-      "unrealizedPnlPct": 16.47,
-      "weight": 33.54
-    },
-    {
-      "symbol": "VOO",
-      "name": "VANGUARD S&P 500 ETF",
-      "assetClass": "ETF",
-      "sector": "US Large Cap ETF",
-      "unrealizedPnlPct": 14.12,
-      "weight": 34.01
-    }
-  ],
+  "holdings": [],
   "equity": [
     {
       "date": "2026-03-04",
@@ -1557,7 +1532,7 @@
     },
     {
       "date": "2026-12-02",
-      "index": 108.0
+      "index": 107.74
     }
   ],
   "monthly": [
